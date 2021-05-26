@@ -1,1 +1,1 @@
-Welcome to the pyefun wiki!
+欢迎访问易函数的wike
